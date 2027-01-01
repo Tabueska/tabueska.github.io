@@ -18,7 +18,7 @@ Your progress, your settings, the name you give your character, your answers to 
 
 Naming your character is optional. Please don't use your real name; you can change or delete the name in `Settings > Character name`.
 
-Memory photos show your in-game character. The game never opens your camera and doesn't read the photos in your gallery. A card leaves the game only when you choose to share it or save it; iPhone asks for permission before saving.
+Memory photos show your in-game character. The game never opens your camera and doesn't read the photos in your gallery. A card leaves the game only when you choose to share it or save it; iPhone asks for permission before saving. If you gave your character a name, the card shows it too, and the people you send the card to will see it.
 
 ## Ads
 
@@ -94,7 +94,7 @@ Oyundaki ilerlemen, ayarların, karakterine verdiğin ad, AI'ın sorularına ver
 
 Karakterine ad vermek zorunda değilsin. Gerçek adını yazma; yazdığın adı `Ayarlar > Karakter adı` satırından değiştirebilir ya da silebilirsin.
 
-Hatıra fotoğrafları oyundaki karakteri gösterir. Oyun kameranı açmaz ve galerindeki fotoğrafları okumaz. Bir kartı paylaşırsan ya da galerine kaydedersen bunu sen seçmiş olursun; iPhone kaydetmeden önce izin sorar.
+Hatıra fotoğrafları oyundaki karakteri gösterir. Oyun kameranı açmaz ve galerindeki fotoğrafları okumaz. Bir kartı paylaşırsan ya da galerine kaydedersen bunu sen seçmiş olursun; iPhone kaydetmeden önce izin sorar. Karakterine ad verdiysen bu ad kartta da yazar ve kartı gönderdiğin kişiler onu görür.
 
 ## Reklamlar
 
