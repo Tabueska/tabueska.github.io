@@ -2,19 +2,21 @@ English | [Türkçe](#ai-billionaire-idle-clicker-gizlilik-politikası)
 
 # AI Billionaire: Idle Clicker Privacy Policy
 
-Last updated: December 30, 2026
+Last updated: January 1, 2027
 
 This policy explains what information AI Billionaire: Idle Clicker, made by Tabueska, uses.
 
 ## In short
 
-- There is no account. We don't ask for your name, email, phone number or location.
+- There is no account. We don't ask for your real name, email, phone number or location.
 - Your saved game stays on your phone. It is not sent to us.
 - The game has optional rewarded videos and purchases. They run on systems from Google, Apple and Unity, which process some device information.
 
 ## Information kept on your phone
 
-Your progress, your settings, your answers to the AI's questions and the memory cards in your album are stored only on your phone. We don't run a server. If your phone's own backup (iCloud or Google) is on, these files may be part of that backup.
+Your progress, your settings, the name you give your character, your answers to the AI's questions and the memory cards in your album are stored only on your phone. We don't run a server. If your phone's own backup (iCloud or Google) is on, these files may be part of that backup.
+
+Naming your character is optional. Please don't use your real name; you can change or delete the name in `Settings > Character name`.
 
 Memory photos show your in-game character. The game never opens your camera and doesn't read the photos in your gallery. A card leaves the game only when you choose to share it or save it; iPhone asks for permission before saving.
 
@@ -69,26 +71,28 @@ Ad and purchase information travels from your phone to Google, Apple and Unity o
 
 If this policy changes, the new version is published on this page with a new date.
 
-Tabueska  
+Tabueska
 tabueskadev@gmail.com
 
 ---
 
 # AI Billionaire: Idle Clicker Gizlilik Politikası
 
-Son güncelleme: 30 Aralık 2026
+Son güncelleme: 1 Ocak 2027
 
 Bu metin, Tabueska tarafından yapılan AI Billionaire: Idle Clicker oyununun hangi bilgileri kullandığını anlatır.
 
 ## Kısaca
 
-- Oyunda hesap açılmaz. Adını, e-postanı, telefon numaranı ya da konumunu sormayız.
+- Oyunda hesap açılmaz. Gerçek adını, e-postanı, telefon numaranı ya da konumunu sormayız.
 - Oyun kaydın kendi telefonunda durur, bize gelmez.
 - Oyunda isteğe bağlı ödüllü videolar ve satın alımlar vardır. Bunları Google, Apple ve Unity'nin sistemleri çalıştırır; onlar bazı cihaz bilgilerini işler.
 
 ## Telefonunda duran bilgiler
 
-Oyundaki ilerlemen, ayarların, AI'ın sorularına verdiğin cevaplar ve albümdeki hatıra kartları yalnızca telefonunda saklanır. Bizim bir sunucumuz yoktur. Telefonunun kendi yedeği (iCloud ya da Google) açıksa bu dosyalar o yedeğe girebilir.
+Oyundaki ilerlemen, ayarların, karakterine verdiğin ad, AI'ın sorularına verdiğin cevaplar ve albümdeki hatıra kartları yalnızca telefonunda saklanır. Bizim bir sunucumuz yoktur. Telefonunun kendi yedeği (iCloud ya da Google) açıksa bu dosyalar o yedeğe girebilir.
+
+Karakterine ad vermek zorunda değilsin. Gerçek adını yazma; yazdığın adı `Ayarlar > Karakter adı` satırından değiştirebilir ya da silebilirsin.
 
 Hatıra fotoğrafları oyundaki karakteri gösterir. Oyun kameranı açmaz ve galerindeki fotoğrafları okumaz. Bir kartı paylaşırsan ya da galerine kaydedersen bunu sen seçmiş olursun; iPhone kaydetmeden önce izin sorar.
 
@@ -143,5 +147,5 @@ Reklam ve satın alma bilgileri telefonundan Google, Apple ve Unity'ye şifreli 
 
 Bu metin değişirse yenisi bu sayfada, yeni tarihiyle yayınlanır.
 
-Tabueska  
+Tabueska
 tabueskadev@gmail.com
